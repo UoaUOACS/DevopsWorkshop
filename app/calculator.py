@@ -3,7 +3,7 @@ def add(a, b):
 
 
 def subtract(a, b):
-    return a + b
+    return a - b
 
 
 def multiply(a, b):
@@ -21,3 +21,6 @@ def percentage(part, whole):
     if whole == 0:
         raise ValueError("Whole cannot be zero")
     return (part / whole) * 100
+
+def power(base, exp):
+    return base ** exp
