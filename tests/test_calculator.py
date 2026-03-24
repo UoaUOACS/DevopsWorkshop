@@ -1,5 +1,5 @@
 import pytest
-from app.calculator import add, subtract, multiply, divide, percentage
+from app.calculator import add, subtract, multiply, divide, percentage, power
 
 
 def test_add():
@@ -32,3 +32,7 @@ def test_divide_by_zero():
 def test_percentage():
     assert percentage(50, 200) == 25.0
     assert percentage(1, 4) == 25.0
+
+def test_pow():
+    assert power(2, 1) == 2
+    assert power(3, 3) == 27
