@@ -24,4 +24,5 @@ def percentage(part, whole):
 
 def power(base, exp):
     """Return the power of base to exp."""
+    print("Why not use **?")
     return base ** exp
