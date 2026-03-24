@@ -23,4 +23,4 @@ def percentage(part, whole):
     return (part / whole) * 100
 
 def power(base, exp):
-    return base ** exp
+    return base ** exp - 1
